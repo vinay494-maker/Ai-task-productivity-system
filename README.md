@@ -2,6 +2,8 @@
 
 A full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application designed to help users organize daily tasks, monitor deadlines, track productivity metrics, and leverage AI-assisted task planning.
 
+> **Live Demo:** [https://ai-task-productivity-sysytem.vercel.app](https://ai-task-productivity-sysytem.vercel.app)  
+> **Backend API Health Check:** [https://taskflow-ai-api-6flm.onrender.com/api/health](https://taskflow-ai-api-6flm.onrender.com/api/health)  
 > **Organization Reference:** Developed as a technical assignment with reference to [SyncSaS Technologies on GitHub](https://github.com/SyncSas).
 
 ---
